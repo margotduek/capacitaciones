@@ -176,12 +176,14 @@
 <div class="nav">
   <div class="links" id="navlinks">
     <a href="#carriles">Tu carril</a>
+    <a href="#frases">Las tres frases</a>
     <a href="#b1">1 · Línea de salida</a>
     <a href="#b2">2 · Tu archivo</a>
     <a href="#b3">3 · El cotejo</a>
     <a href="#b4">4 · El tablero</a>
     <a href="#b5">5 · El skill</a>
     <a href="#extra">Si trajiste tarea</a>
+    <a href="#limites">Lo que no hace</a>
     <a href="#cierre">Cierre</a>
   </div>
   <button class="toggle" id="themeBtn">🌙 Oscuro</button>
@@ -268,6 +270,31 @@
       <div class="tarea"><input type="checkbox" data-t="s2-sm-5"><div><div class="who">Bloque 5 · el que armamos entre todos</div><div class="tt">El corte de estacionamiento</div><div class="td">Este es el que va en la pantalla grande, porque es el más claro de los cuatro. Lo armamos en vivo y los demás copian el método.</div></div></div>
       <div class="tarea"><input type="checkbox" data-t="s2-sm-6"><div><div class="who">El lunes que viene</div><div class="tt">El cotéjame de los lunes</div><div class="td">Cada lunes, el estado de cuenta contra tu Excel, con el procedimiento que te quedó escrito. Si lo haces tres lunes seguidos, el cuarto ya sabemos exactamente qué automatizar.</div></div></div>
     </div>
+  </div>
+</section>
+
+<!-- FRASES -->
+<section class="module" id="frases">
+  <div class="wrap">
+    <div class="head"><div class="mico">🔑</div><div><div class="badge">LLÉVATE ESTO AUNQUE SE TE OLVIDE TODO LO DEMÁS</div><h3>Las tres frases</h3></div></div>
+    <p class="lead">Van a ver que casi todos los prompts de hoy repiten las mismas tres frases. No es casualidad: son las que separan a alguien que lo usa bien de alguien que se decepciona a la semana. Si se les olvida todo lo demás, que no se les olviden estas.</p>
+
+    <div class="sub">
+      <div class="sh"><span class="sn">1</span><h4>&ldquo;No me modifiques nada, solo dime.&rdquo;</h4></div>
+      <p style="font-size:15px;margin:0">El control se queda contigo. Él señala, tú decides qué se cambia. Es la diferencia entre una herramienta y alguien metiéndole mano a tus archivos sin que lo veas. Úsala siempre que le subas algo que te importe.</p>
+    </div>
+
+    <div class="sub">
+      <div class="sh"><span class="sn">2</span><h4>&ldquo;Antes de proponerme nada, pregúntame.&rdquo;</h4></div>
+      <p style="font-size:15px;margin:0">Sin esto contesta de inmediato, y para contestar de inmediato tiene que suponer. Con esto te interroga primero y la respuesta sale con tus datos, no con los de un despacho promedio. Es la frase que más cambia la calidad de lo que sale, y la que casi nadie usa.</p>
+    </div>
+
+    <div class="sub">
+      <div class="sh"><span class="sn">3</span><h4>&ldquo;Dime de dónde sacaste eso.&rdquo;</h4></div>
+      <p style="font-size:15px;margin:0">Archivo, hoja y renglón. Lo que hace útil a esto no es que acierte, es que puedas comprobar en diez segundos si acertó. Si no te puede decir de dónde salió un número, ese número no existe.</p>
+    </div>
+
+    <div class="note"><b>Y una cuarta, para cuando le pidas números.</b> &ldquo;En lo que no estés seguro, no adivines: ponlo en una lista aparte.&rdquo; Sin eso rellena los huecos con algo que suena razonable. Con eso te entrega los huecos marcados como huecos, que es justo lo que necesitas.</div>
   </div>
 </section>
 
@@ -455,7 +482,46 @@ Dame dos opciones distintas: una con pocos proyectos grandes y otra con más pro
       </ul>
     </div>
 
+    <div class="sub">
+      <div class="sh"><span class="sn">3</span><h4>El trabajo que haces idéntico cada mes</h4></div>
+      <p style="font-size:15px;margin-bottom:10px">El caso más claro del despacho es el convenio modificatorio de renta: mismo formato, mismo cálculo, cambia el inquilino. Hoy se hace en un chat que ya lleva meses y está larguísimo. La prueba es hacerlo en un chat nuevo, en limpio, dándole nada más el contrato.</p>
+      <div class="prompt">Te subo el contrato vigente de un inquilino. Hazme el convenio modificatorio de renta a partir del mes que entra, por un año, respetando las condiciones ya pactadas, aplicando el incremento acordado y ajustando el depósito en garantía en la misma proporción.
+
+Antes de calcular nada, dime qué porcentaje y qué depósito vas a usar y de dónde los sacaste, y espera mi confirmación.<button class="copy">Copiar</button></div>
+      <p style="font-size:15px;margin:0">Si en el chat nuevo sale igual de bien que en el largo, ya está probado que se puede convertir en skill. Si sale peor, la diferencia es justo lo que hay que escribirle para que no se le olvide.</p>
+    </div>
+
     <div class="salio"><b>Ya salió si:</b> saliste sabiendo en qué cajitas vas a separar tu trabajo, aunque sean dos.</div>
+  </div>
+</section>
+
+<!-- LIMITES -->
+<section class="module" id="limites">
+  <div class="wrap">
+    <div class="head"><div class="mico">🚧</div><div><div class="badge">PARA QUE NO SE LLEVEN UN CHASCO</div><h3>Lo que todavía no hace</h3></div></div>
+    <p class="lead">Esto es tan importante como lo que sí hace. La gente que se decepciona a la semana es la que esperaba algo de esta lista.</p>
+
+    <div class="sub">
+      <div class="sh"><span class="sn">1</span><h4>No entra a su banco, y así va a seguir</h4></div>
+      <p style="font-size:15px;margin:0">Por eso el cotejo se hace subiendo el estado de cuenta, no conectándolo. Y así debe quedarse: al banco no se le da acceso a nada, por el mismo motivo por el que no le darían la chequera a alguien que entró ayer.</p>
+    </div>
+
+    <div class="sub">
+      <div class="sh"><span class="sn">2</span><h4>No sabe lo que no le dijiste</h4></div>
+      <p style="font-size:15px;margin:0">Si el dato vive en una libreta, en un WhatsApp o en su cabeza, para él no existe. Cuando algo salga incompleto, la primera pregunta no es por qué se equivocó, es qué no le di.</p>
+    </div>
+
+    <div class="sub">
+      <div class="sh"><span class="sn">3</span><h4>Si lo dejas adivinar, adivina</h4></div>
+      <p style="font-size:15px;margin:0">Y lo hace con mucha seguridad, que es lo peligroso. Por eso la cuarta frase. Un hueco marcado como hueco sirve; un hueco rellenado con algo que suena bien, no.</p>
+    </div>
+
+    <div class="sub">
+      <div class="sh"><span class="sn">4</span><h4>No manda nada solo, y eso lo decidieron ustedes</h4></div>
+      <p style="font-size:15px;margin:0">Los correos de cobranza de la sesión pasada quedaron en borradores, no se enviaron. Eso no fue una limitación, fue cómo quedaron sus permisos: leer sí, mandar solo con su visto bueno. Déjenlo así.</p>
+    </div>
+
+    <div class="note"><b>Y lo que sí puede cambiar pronto:</b> que el cotejo corra solo cada lunes y les avise, en vez de que ustedes se lo pidan. Eso ya no es usar la herramienta, es montarles algo encima. Es la conversación que sigue.</div>
   </div>
 </section>
 
@@ -465,6 +531,7 @@ Dame dos opciones distintas: una con pocos proyectos grandes y otra con más pro
     <div class="head"><div class="mico">🗺️</div><div><div class="badge">CIERRE</div><h3>Con qué te vas y qué sigue</h3></div></div>
 
     <div class="carril">Lo que te llevas hoy</div>
+    <div class="tarea"><input type="checkbox" data-t="s2-fin-0"><div><div class="tt">Las tres frases</div><div class="td">No me modifiques nada · Antes de proponerme nada, pregúntame · Dime de dónde sacaste eso. Si se te olvida todo lo demás, con esas tres sigues ganando.</div></div></div>
     <div class="tarea"><input type="checkbox" data-t="s2-fin-1"><div><div class="tt">Tu cuenta puesta y sabiendo quién eres</div><div class="td">Con la privacidad como la quieres y la memoria prendida.</div></div></div>
     <div class="tarea"><input type="checkbox" data-t="s2-fin-2"><div><div class="tt">Un cotejo hecho sobre tus propios números</div><div class="td">Con las diferencias comprobadas, no creídas.</div></div></div>
     <div class="tarea"><input type="checkbox" data-t="s2-fin-3"><div><div class="tt">Un tablero que contesta tu pregunta</div><div class="td">El primero de muchos, y ya sabes cómo pedirle cambios.</div></div></div>
@@ -521,6 +588,8 @@ Dame dos opciones distintas: una con pocos proyectos grandes y otra con más pro
         <li><b>14:20 el tablero (20).</b> El bloque que pidieron y el que más va a gustar.</li>
         <li><b>14:40 el skill (15).</b> Uno solo, proyectado, el de Jacobo SM.</li>
         <li><b>14:55 cierre (5).</b> Y lo comercial.</li>
+        <li><b>Las tres frases son el remate de la sesión.</b> Es lo único que se van a acordar en una semana. Repetirlas en voz alta cada vez que aparezcan en un prompt, y cerrar con ellas. Si solo te diera tiempo de enseñar una cosa hoy, es esa sección.</li>
+        <li><b>"Lo que no hace" va antes del cierre comercial, no después.</b> Decir los límites tú, antes de que los descubran solos, es lo que hace que te crean lo demás. Y el último punto deja parada la conversación de automatizar.</li>
         <li><b>El bloque "Si trajiste tarea" es colchón.</b> Sale solo si sobran diez minutos, o si en la ronda resulta que sí hicieron cosas y los bloques 1 y 2 vuelan. Lo de los proyectos es lo único que vale la pena rescatar sí o sí: era la única tarea que les tocaba a los cuatro y en la sesión 1 quedó prometido.</li>
       </ul>
       <div class="note"><b>En el calendario son dos horas, pero se vendieron sesiones de hora y media.</b> Si hay que recortar, lo que se cae es el bloque 5: el método de la entrevista se puede explicar en tres minutos sin armarlo.</div>
